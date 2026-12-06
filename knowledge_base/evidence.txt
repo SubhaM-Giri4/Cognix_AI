@@ -1,0 +1,29 @@
+E01: Gallery Photograph
+Nina's original camera file shows the Midnight Portrait on the Gallery 2 wall at 21:08. The camera clock was checked against the museum clock and matched within five seconds. This establishes the portrait's presence at that time.
+
+E02: Service Corridor Access Log
+The service corridor reader recorded credential LP-04, assigned to Leo Park, at 21:12. The door provides a route between Gallery 2 and the loading area. The reader has no camera and does not verify the holder's identity. No record establishes whether the credential was shared, copied, or used by Leo.
+
+E03: Workshop Camera
+The workshop camera shows Leo inside at 21:00 and again at 21:19. A recording failure leaves no footage from 21:06 to 21:18. The footage cannot establish whether he stayed continuously or left during that interval.
+
+E04: Blue Glove Fragment
+A fragment of blue nitrile glove was found beneath the empty frame at 21:32. Museum restoration staff and event caterers both use this type of glove. No usable fingerprint or DNA result is available. The fragment has not been linked to any individual.
+
+E05: Archive Door Log
+Mira's credential MS-01 opened the archive at 21:05. The archive door does not record exits and has no interior camera. This supports an entry at 21:05 but does not establish how long Mira stayed.
+
+E06: Courtyard Video
+Continuous courtyard video shows Nina from 21:11 through 21:21 carrying her camera bag. It does not cover 21:10 or 21:22. The visible bag is approximately 40 by 30 centimetres. The portrait canvas measures 80 by 60 centimetres; whether it was rolled or otherwise altered is unknown.
+
+E07: Alarm Audit
+Omar's security account disabled the Gallery 2 motion alarm at 21:10 and re-enabled it at 21:18. Disabling the motion alarm does not disable cameras or door readers. The audit records an account action and does not establish who physically used the terminal.
+
+E08: Loading Area Camera
+At 21:15, a person in a dark coat pushed a covered trolley across the loading area. The face and trolley contents are not visible. No vehicle registration is readable. The footage does not identify the person or establish that the portrait was on the trolley.
+
+E09: Security Office Camera
+Continuous footage shows Omar seated at the security terminal from 21:00 to 21:25. His hands and the terminal screen are not visible clearly enough to determine each action he performed.
+
+E10: Event Tablet Message
+A message sent at 21:09 from the shared event tablet requested an eight-minute alarm pause for a lighting demonstration. The tablet was accessible to museum staff at the reception desk. No individual login or footage identifies the sender. No lighting demonstration was listed in the official event schedule.

@@ -1,0 +1,11 @@
+CASE MUSEUM-017: The Missing Midnight Portrait
+This is a fictional training case. On 14 November 2026, the Midnight Portrait disappeared from Gallery 2 of the Bellweather Museum during a private exhibition. All times in the case files use the museum's local clock and the 24-hour format.
+
+Discovery and Scope
+Curator Mira Sen reported the portrait missing at 21:20. The last verified photograph showing it on the wall was taken at 21:08. Investigators are examining the interval from 21:08 to 21:20. No arrest has been made and the portrait has not been recovered.
+
+People of Interest
+Mira Sen is the curator. Leo Park is a restoration technician. Nina Rao is an event photographer. Omar Das is the security supervisor. Being a person of interest does not establish guilt.
+
+Evidence Status
+Access logs identify credentials, not necessarily the person using them. Witness statements are claims unless independently corroborated. An inconsistency can justify further investigation but does not prove theft. The available records do not establish who removed the portrait.
