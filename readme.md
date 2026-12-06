@@ -1,12 +1,20 @@
 ﻿# CaseFiles: Detective AI Assistant
 
-A beginner Python project that uses RAG to answer questions about a fictional museum theft. It searches local case files and answers with source citations.
+**One missing portrait. Four suspects. What does the evidence actually say?**
+
+Meet CaseFiles, a Python detective assistant powered by Retrieval-Augmented Generation (RAG). Explore a fictional museum theft, question alibis, and follow the clues through conversations backed by local case documents.
 
 ## Features
 
-- Search evidence, suspect statements, and witness accounts.
-- Save embeddings in a JSON file for reuse.
-- Get the current time and city weather through tools.
+- **Search by meaning:** Find relevant clues using embeddings and cosine similarity.
+- **Trace the sources:** Answers cite case filenames and chunk IDs.
+- **Question the alibis:** Explore suspect statements, witness accounts, and timelines.
+- **Handle uncertainty:** Prompted to separate claims from evidence and acknowledge missing facts.
+- **Reuse the evidence index:** Save embeddings in JSON for faster startup on later runs.
+- **Choose tools during conversation:** Search the case, check the current time, or fetch city weather.
+- **Keep the conversation going:** Ask follow-up questions with in-session chat history.
+
+Built with Python, NumPy, and the OpenAI client, with the retrieval logic written directly in the project.
 
 ## Setup
 
@@ -17,19 +25,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install openai python-dotenv numpy requests
 ```
 
-Create a `.env` file with your server and model settings:
-
-```dotenv
-BASE_URL=http://localhost:11434/v1
-API_KEY=ollama
-MODEL=your-chat-model
-EMBED_MODEL=your-embedding-model
-KB_FOLDER=knowledge_base
-VECTOR_STORE=knowledge_base/vector_store.json
-DEBUG=False
-```
-
-Use a chat model that supports tool calling and an embedding model available on your server. The URL above is an example for local Ollama.
+Configure your model server and local settings before running. The project needs a chat model with tool calling and an embedding model.
 
 Run from the project folder:
 
